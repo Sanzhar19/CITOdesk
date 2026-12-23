@@ -1,0 +1,9 @@
+Компоненты готовой сборки CITOdesk
+
+Python 3.14, Python Software Foundation. Текст лицензии: Python_LICENSE.txt.
+PySide6-Essentials и shiboken6 6.12.0, Qt for Python Team. Метаданные установленных пакетов разрешают LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only. В поставке используются отдельные заменяемые библиотеки; исходники CITOdesk также приложены. Тексты LGPL-3.0.txt и GPL-3.0.txt приложены; дополнительные исходные файлы условий коммерческой альтернативы сохранены без изменения.
+Исходники и лицензии Qt: https://code.qt.io/ и https://doc.qt.io/qtforpython-6/licenses.html
+pyodbc и python-dotenv — тексты лицензий сохранены рядом.
+PyInstaller используется только для сборки; исходники проекта можно запустить обычным Python без него.
+
+Библиотеки в _runtime нельзя удалять по отдельности без понимания их зависимостей. Для пересборки используется tools/build_release.py.
